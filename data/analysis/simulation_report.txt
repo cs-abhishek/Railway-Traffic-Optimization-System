@@ -1,0 +1,29 @@
+RAILWAY SIMULATION ANALYSIS REPORT
+==================================================
+
+BASIC STATISTICS:
+Total Records: 1197
+Unique Trains: 19
+Simulation Duration: 62 minutes
+
+DELAY ANALYSIS:
+Total Delay Events: 492
+Average Delay: 274.16 minutes
+Maximum Delay: 819 minutes
+
+SPEED ANALYSIS:
+Average Speed: 0.00 km/h
+Maximum Speed: 0 km/h
+
+SIGNAL STATE DISTRIBUTION:
+red: 499
+
+DELAY REASONS:
+red_signal: 448
+signal_failure: 15
+wildlife: 8
+weather: 7
+track_maintenance: 5
+passenger_incident: 5
+mechanical_issue: 4
+

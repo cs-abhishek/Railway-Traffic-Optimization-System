@@ -1,0 +1,16 @@
+# Data Output Directory
+
+This directory contains output results from the railway traffic optimization system.
+
+## Output Files
+
+The system generates the following types of output files:
+
+- `optimization_results.json`: Main optimization results
+- Performance metrics and reports
+- Optimized schedules
+- Visualization data
+
+## File Structure
+
+Results are organized by timestamp and optimization run.

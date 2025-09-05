@@ -1,0 +1,8 @@
+timestamp,train_id,current_block,position_in_block,speed_kmh,delay_minutes,priority,signal_state,status
+2025-09-05T22:49:23.279719,EXP001,A1,0.0,0,0,high,red,active
+2025-09-05T22:49:23.279719,EXP002,F_G,0.0,0,0,high,red,active
+2025-09-05T22:49:23.279719,PASS101,N/A,0.0,0,0,medium,green,waiting
+2025-09-05T22:49:23.279719,PASS102,J2_D,0.0,0,0,medium,red,active
+2025-09-05T22:49:23.279719,PASS103,YARD,0.0,0,0,medium,red,active
+2025-09-05T22:49:23.279719,FRT501,N/A,0.0,0,0,low,green,waiting
+2025-09-05T22:49:23.279719,FRT502,E_F,0.0,0,0,low,red,active

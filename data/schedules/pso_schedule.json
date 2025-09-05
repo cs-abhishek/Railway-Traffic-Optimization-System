@@ -1,0 +1,192 @@
+[
+  {
+    "train_id": "EXP001",
+    "action_type": "slow",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - reduce speed for safety",
+    "expected_delay_reduction": 6.7
+  },
+  {
+    "train_id": "EXP002",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - proceed to reduce delay",
+    "expected_delay_reduction": 7.1000000000000005
+  },
+  {
+    "train_id": "PASS101",
+    "action_type": "slow",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - reduce speed for safety",
+    "expected_delay_reduction": 0
+  },
+  {
+    "train_id": "PASS102",
+    "action_type": "slow",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - reduce speed for safety",
+    "expected_delay_reduction": 40.95
+  },
+  {
+    "train_id": "PASS103",
+    "action_type": "slow",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - reduce speed for safety",
+    "expected_delay_reduction": 38.95
+  },
+  {
+    "train_id": "FRT501",
+    "action_type": "slow",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - reduce speed for safety",
+    "expected_delay_reduction": 0
+  },
+  {
+    "train_id": "FRT502",
+    "action_type": "slow",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - reduce speed for safety",
+    "expected_delay_reduction": 23.900000000000002
+  },
+  {
+    "train_id": "EXP003",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - proceed to reduce delay",
+    "expected_delay_reduction": 0
+  },
+  {
+    "train_id": "EXP004",
+    "action_type": "slow",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - reduce speed for safety",
+    "expected_delay_reduction": 0
+  },
+  {
+    "train_id": "PASS104",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - proceed to reduce delay",
+    "expected_delay_reduction": 0
+  },
+  {
+    "train_id": "PASS105",
+    "action_type": "slow",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - reduce speed for safety",
+    "expected_delay_reduction": 0
+  },
+  {
+    "train_id": "PASS106",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - proceed to reduce delay",
+    "expected_delay_reduction": 80.0
+  },
+  {
+    "train_id": "PASS107",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - proceed to reduce delay",
+    "expected_delay_reduction": 0
+  },
+  {
+    "train_id": "FRT503",
+    "action_type": "hold",
+    "target_block": null,
+    "recommended_speed": null,
+    "hold_duration": 10,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - hold to avoid conflicts",
+    "expected_delay_reduction": 0
+  },
+  {
+    "train_id": "FRT504",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - proceed to reduce delay",
+    "expected_delay_reduction": 44.300000000000004
+  },
+  {
+    "train_id": "FRT505",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - proceed to reduce delay",
+    "expected_delay_reduction": 0
+  },
+  {
+    "train_id": "LOCAL01",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - proceed to reduce delay",
+    "expected_delay_reduction": 0
+  },
+  {
+    "train_id": "LOCAL02",
+    "action_type": "slow",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - reduce speed for safety",
+    "expected_delay_reduction": 38.7
+  },
+  {
+    "train_id": "LOCAL03",
+    "action_type": "slow",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "PSO optimization - reduce speed for safety",
+    "expected_delay_reduction": 0
+  }
+]

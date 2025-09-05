@@ -1,0 +1,92 @@
+# Railway Simulation Configuration
+
+simulation:
+  # Basic simulation parameters
+  duration_minutes: 120
+  time_acceleration: 1 # 1 real second = 1 simulated minute
+  output_file: "data/simulation/railway_simulation.csv"
+
+  # Network configuration
+  network:
+    # Track block definitions (block_id, length_km, max_speed_kmh)
+    blocks:
+      - ["A1", 5.0, 120] # Station A to Junction 1
+      - ["J1_B", 8.0, 100] # Junction 1 to Station B
+      - ["J1_C", 12.0, 80] # Junction 1 to Station C
+      - ["B2", 6.0, 120] # Station B to Junction 2
+      - ["C2", 10.0, 100] # Station C to Junction 2
+      - ["J2_D", 15.0, 160] # Junction 2 to Station D
+      - ["D_E", 20.0, 140] # Station D to Station E
+      - ["E_F", 18.0, 120] # Station E to Station F
+      - ["F_G", 10.0, 100] # Station F to Station G
+      - ["YARD", 5.0, 50] # Yard tracks
+
+  # Train configuration
+  trains:
+    # Express trains (high priority)
+    - train_id: "EXP001"
+      priority: "high"
+      max_speed: 160
+      route: ["A1", "J1_B", "B2", "J2_D", "D_E", "E_F"]
+
+    - train_id: "EXP002"
+      priority: "high"
+      max_speed: 160
+      route: ["F_G", "E_F", "D_E", "J2_D", "C2", "J1_C"]
+
+    # Regular passenger trains (medium priority)
+    - train_id: "PASS101"
+      priority: "medium"
+      max_speed: 120
+      route: ["A1", "J1_C", "C2", "J2_D"]
+
+    - train_id: "PASS102"
+      priority: "medium"
+      max_speed: 120
+      route: ["J2_D", "D_E", "E_F", "F_G"]
+
+    - train_id: "PASS103"
+      priority: "medium"
+      max_speed: 120
+      route: ["YARD", "A1", "J1_B", "B2"]
+
+    # Freight trains (low priority)
+    - train_id: "FRT501"
+      priority: "low"
+      max_speed: 80
+      route: ["YARD", "A1", "J1_B", "B2", "J2_D", "D_E"]
+
+    - train_id: "FRT502"
+      priority: "low"
+      max_speed: 80
+      route: ["E_F", "D_E", "J2_D", "B2", "J1_B", "A1", "YARD"]
+
+  # Operational parameters
+  operations:
+    min_headway_minutes: 3
+    station_dwell_time_minutes: 2
+    signal_change_probability: 0.02 # probability per minute
+    delay_probability: 0.05 # probability of unexpected delay per minute
+
+    # Speed multipliers by priority
+    priority_speed_multipliers:
+      high: 1.0
+      medium: 0.9
+      low: 0.8
+
+    # Possible delay reasons and their probability weights
+    delay_reasons:
+      signal_failure: 0.2
+      track_maintenance: 0.15
+      weather: 0.1
+      mechanical_issue: 0.2
+      passenger_incident: 0.15
+      wildlife: 0.05
+      waiting_next_block: 0.15
+
+  # Analysis and reporting
+  analysis:
+    create_visualizations: true
+    export_summary_report: true
+    output_directory: "data/analysis"
+    chart_dpi: 300

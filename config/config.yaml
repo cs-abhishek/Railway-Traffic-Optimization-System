@@ -1,0 +1,58 @@
+# Railway Traffic Optimization System Configuration
+
+# Application Settings
+app:
+  name: "Railway Traffic Optimization System"
+  version: "1.0.0"
+  debug: false
+
+# Data Processing Configuration
+data_config:
+  input_directory: "data/input"
+  output_directory: "data/output"
+  simulation_directory: "data/simulation"
+  supported_formats: ["csv", "json", "xlsx"]
+
+# Optimizer Configuration
+optimizer_config:
+  algorithm: "genetic_algorithm"
+  population_size: 100
+  generations: 1000
+  mutation_rate: 0.1
+  crossover_rate: 0.8
+
+  # Optimization objectives
+  objectives:
+    - minimize_delays
+    - maximize_throughput
+    - minimize_energy_consumption
+
+  # Constraints
+  constraints:
+    max_train_speed: 160 # km/h
+    min_headway: 3 # minutes
+    station_dwell_time: 2 # minutes
+
+# Model Configuration
+model_config:
+  model_type: "neural_network"
+  model_path: "models/trained_models"
+  training_data_path: "data/training"
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  log_directory: "logs"
+  max_log_size: "10MB"
+  backup_count: 5
+
+# Database Configuration (if needed)
+database:
+  type: "sqlite"
+  path: "data/railway_optimization.db"
+
+# API Configuration (if exposing as service)
+api:
+  host: "localhost"
+  port: 8000
+  debug: false

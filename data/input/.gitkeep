@@ -1,0 +1,24 @@
+# Data Input Directory
+
+This directory contains input data files for the railway traffic optimization system.
+
+## Supported File Formats
+
+- CSV (.csv)
+- JSON (.json)
+- Excel (.xlsx)
+
+## Expected Data Structure
+
+Input files should contain traffic data with the following columns:
+
+- `train_id`: Unique identifier for each train
+- `departure_time`: Scheduled departure time
+- `arrival_time`: Scheduled arrival time
+- `route`: Route information
+- `priority`: Train priority level (optional)
+- `capacity`: Train capacity (optional)
+
+## Sample Data
+
+Place your traffic data files here for processing by the system.

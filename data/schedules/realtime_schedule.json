@@ -1,0 +1,82 @@
+[
+  {
+    "train_id": "EXP001",
+    "action_type": "priority_override",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "High priority train with 15min delay",
+    "expected_delay_reduction": 4.5
+  },
+  {
+    "train_id": "EXP002",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 40,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "Maintain current operation",
+    "expected_delay_reduction": 0
+  },
+  {
+    "train_id": "PASS106",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "Excessive delay: 800min",
+    "expected_delay_reduction": 160.0
+  },
+  {
+    "train_id": "PASS103",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "Excessive delay: 779min",
+    "expected_delay_reduction": 155.8
+  },
+  {
+    "train_id": "LOCAL02",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "Excessive delay: 774min",
+    "expected_delay_reduction": 154.8
+  },
+  {
+    "train_id": "PASS102",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "Excessive delay: 25min",
+    "expected_delay_reduction": 5.0
+  },
+  {
+    "train_id": "FRT504",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 0.0,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "Excessive delay: 443min",
+    "expected_delay_reduction": 88.60000000000001
+  },
+  {
+    "train_id": "FRT502",
+    "action_type": "proceed",
+    "target_block": null,
+    "recommended_speed": 60,
+    "hold_duration": null,
+    "priority_adjustment": null,
+    "reason": "Maintain current operation",
+    "expected_delay_reduction": 0
+  }
+]
